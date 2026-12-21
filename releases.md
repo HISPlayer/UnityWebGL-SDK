@@ -1,5 +1,9 @@
 # HISPlayer Unity WebGL SDK Release Notes
 
+### Version 4.20.0
+##### December XX, 2026
+- [**Added**] Include AI Skills in SDK package
+
 ### Version 4.19.2
 ##### November 20, 2026
 - [**Improvement**] Improvement of software robustness.
