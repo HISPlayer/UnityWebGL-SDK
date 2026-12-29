@@ -17,6 +17,8 @@ Getting started with HISPlayer consists of implementing the following steps:
 
     2.4 Build and Run
 
+You can also use the [AI Skills](./ai-skills.md) of the SDK package to help an AI coding assistant with these steps. To use AI Skills you should import package first.
+
 It's also possible to import the [HISPlayer Sample](https://hisplayer.github.io/UnitySamples/#/hisplayer-sample) after completing step 1. The sample is a comprehensive example scene using the HISPlayerSDK to help demonstrate features like play, pause, seek, etc.
 
 ## 1.1 Import package
@@ -162,3 +164,8 @@ Now the configuration it’s done, so it’s time to **Build And Run**. Open **B
 <p align="center">
 <img src="./assets/build-run.png" width=60%>
 </p>
+
+## Use AI Skills (Optional)
+The SDK package includes **AI skills**: files that help an AI coding assistant set up the SDK, add a player to your scene, add features and fix common problems. You can use them while you follow this guide, for example to configure Unity for WebGL or to write the HISPlayer Manager script. They are optional: you can delete the folder, and playback does not need them.
+
+The files are in `Packages/com.hisplayer.hisplayersdk/AI/`. To start, ask your assistant to read `Skills/hisplayer-setup/SKILL.md`. For how to use them, see [**AI Skills**](./ai-skills.md).

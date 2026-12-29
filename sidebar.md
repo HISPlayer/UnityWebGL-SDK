@@ -9,6 +9,7 @@
 - [Unity URP](/unity-urp.md)
 - [Unity HDRP](/unity-hdrp.md)
 - [Obtaining Logs](/obtaining-logs.md)
+- [AI Skills](/ai-skills.md)
 - [Update the SDK](/update-the-sdk.md)
 - [CORS Error](/cors-error.md)
 - [Audio Autoplay](/audio-autoplay.md)
